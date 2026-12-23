@@ -1,0 +1,481 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-14T20:10:43Z"
+ },
+ "title": "Livit — Maquettes",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Explorer · Activités (mosaïque)"
+  },
+  "Carte.dc.html": {
+   "x": 470,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Explorer · Vue carte inclinée"
+  },
+  "Moments.dc.html": {
+   "x": 940,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Explorer · Moments (vidéo)"
+  },
+  "Filtres.dc.html": {
+   "x": 1410,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Explorer · filtres"
+  },
+  "Maintenant.dc.html": {
+   "x": 1880,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Disponible maintenant · swipe vertical"
+  },
+  "Accueil.dc.html": {
+   "x": 2350,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Accueil"
+  },
+  "Recherche.dc.html": {
+   "x": 2820,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "Recherche"
+  },
+  "Etape1.dc.html": {
+   "x": 0,
+   "y": 1564,
+   "w": 390,
+   "h": 844,
+   "title": "Création · 1/2 Ton plan"
+  },
+  "Etape2.dc.html": {
+   "x": 470,
+   "y": 1564,
+   "w": 390,
+   "h": 844,
+   "title": "Création · 2/2 Les détails"
+  },
+  "Publie.dc.html": {
+   "x": 940,
+   "y": 1564,
+   "w": 390,
+   "h": 844,
+   "title": "Après publication · carte de partage"
+  },
+  "GererPlan.dc.html": {
+   "x": 1410,
+   "y": 1564,
+   "w": 390,
+   "h": 844,
+   "title": "Gérer mon plan · demandes"
+  },
+  "MesPlans.dc.html": {
+   "x": 1880,
+   "y": 1564,
+   "w": 390,
+   "h": 844,
+   "title": "Mes plans"
+  },
+  "Apercu.dc.html": {
+   "x": 2350,
+   "y": 1564,
+   "w": 390,
+   "h": 844,
+   "title": "Aperçu du lien dans la messagerie"
+  },
+  "PageWeb.dc.html": {
+   "x": 2820,
+   "y": 1564,
+   "w": 390,
+   "h": 844,
+   "title": "Page web publique du plan"
+  },
+  "PresenceNotif.dc.html": {
+   "x": 0,
+   "y": 2828,
+   "w": 390,
+   "h": 844,
+   "title": "Présence · notification pendant le plan"
+  },
+  "PresenceFin.dc.html": {
+   "x": 470,
+   "y": 2828,
+   "w": 390,
+   "h": 844,
+   "title": "Présence · fin du plan"
+  },
+  "Conv1.dc.html": {
+   "x": 940,
+   "y": 2828,
+   "w": 390,
+   "h": 844,
+   "title": "Conversation de groupe · après le plan"
+  },
+  "MomentNew.dc.html": {
+   "x": 1410,
+   "y": 2828,
+   "w": 390,
+   "h": 844,
+   "title": "Publier un Moment"
+  },
+  "Personnes.dc.html": {
+   "x": 0,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Personnes"
+  },
+  "Profil1.dc.html": {
+   "x": 470,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Profil public"
+  },
+  "Profil2.dc.html": {
+   "x": 940,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Profil public · demande envoyée"
+  },
+  "Messages.dc.html": {
+   "x": 1410,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Messages · discussions"
+  },
+  "Demandes.dc.html": {
+   "x": 1880,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Messages · demandes reçues"
+  },
+  "Conv2.dc.html": {
+   "x": 2350,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Conversation privée"
+  },
+  "Connexions.dc.html": {
+   "x": 2820,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Mes connexions"
+  },
+  "Notifications.dc.html": {
+   "x": 3290,
+   "y": 4092,
+   "w": 390,
+   "h": 844,
+   "title": "Notifications"
+  },
+  "Moi.dc.html": {
+   "x": 0,
+   "y": 5356,
+   "w": 390,
+   "h": 844,
+   "title": "Mon profil"
+  },
+  "Badges.dc.html": {
+   "x": 470,
+   "y": 5356,
+   "w": 390,
+   "h": 844,
+   "title": "Mes badges et progression"
+  },
+  "Demarrage.dc.html": {
+   "x": 0,
+   "y": 6620,
+   "w": 390,
+   "h": 844,
+   "title": "Écran de démarrage"
+  },
+  "Onb1.dc.html": {
+   "x": 470,
+   "y": 6620,
+   "w": 390,
+   "h": 844,
+   "title": "Onboarding · Bienvenue"
+  },
+  "Numero.dc.html": {
+   "x": 940,
+   "y": 6620,
+   "w": 390,
+   "h": 844,
+   "title": "Onboarding · Numéro"
+  },
+  "CodeSMS.dc.html": {
+   "x": 1410,
+   "y": 6620,
+   "w": 390,
+   "h": 844,
+   "title": "Onboarding · Code SMS"
+  },
+  "Onb2.dc.html": {
+   "x": 1880,
+   "y": 6620,
+   "w": 390,
+   "h": 844,
+   "title": "Onboarding · 1/2 Toi"
+  },
+  "Onb3.dc.html": {
+   "x": 2350,
+   "y": 6620,
+   "w": 390,
+   "h": 844,
+   "title": "Onboarding · 2/2 Intérêts"
+  },
+  "Reglages.dc.html": {
+   "x": 0,
+   "y": 7884,
+   "w": 390,
+   "h": 844,
+   "title": "Réglages"
+  },
+  "Confidentialite.dc.html": {
+   "x": 470,
+   "y": 7884,
+   "w": 390,
+   "h": 1100,
+   "title": "Confidentialité et sécurité"
+  },
+  "Signalement.dc.html": {
+   "x": 940,
+   "y": 7884,
+   "w": 390,
+   "h": 844,
+   "title": "Signaler un profil"
+  },
+  "Aide.dc.html": {
+   "x": 1410,
+   "y": 7884,
+   "w": 390,
+   "h": 844,
+   "title": "Aide et sécurité"
+  },
+  "EtatAucunResultat.dc.html": {
+   "x": 0,
+   "y": 9404,
+   "w": 390,
+   "h": 844,
+   "title": "État · Aucun résultat"
+  },
+  "EtatAucuneDiscussion.dc.html": {
+   "x": 470,
+   "y": 9404,
+   "w": 390,
+   "h": 844,
+   "title": "État · Aucune discussion"
+  },
+  "EtatReseau.dc.html": {
+   "x": 940,
+   "y": 9404,
+   "w": 390,
+   "h": 844,
+   "title": "État · Erreur réseau"
+  },
+  "EtatComplet.dc.html": {
+   "x": 1410,
+   "y": 9404,
+   "w": 390,
+   "h": 844,
+   "title": "État · Plan complet"
+  },
+  "EtatAnnule.dc.html": {
+   "x": 1880,
+   "y": 9404,
+   "w": 390,
+   "h": 844,
+   "title": "État · Plan annulé"
+  },
+  "EtatLocalisation.dc.html": {
+   "x": 2350,
+   "y": 9404,
+   "w": 390,
+   "h": 844,
+   "title": "État · Localisation refusée"
+  },
+  "AccueilSombre.dc.html": {
+   "x": 0,
+   "y": 10668,
+   "w": 390,
+   "h": 844,
+   "title": "Accueil · sombre"
+  },
+  "ExplorerSombre.dc.html": {
+   "x": 470,
+   "y": 10668,
+   "w": 390,
+   "h": 844,
+   "title": "Explorer · sombre"
+  },
+  "MessagesSombre.dc.html": {
+   "x": 940,
+   "y": 10668,
+   "w": 390,
+   "h": 844,
+   "title": "Messages · sombre"
+  },
+  "ReglagesSombre.dc.html": {
+   "x": 1410,
+   "y": 10668,
+   "w": 390,
+   "h": 844,
+   "title": "Réglages · mode sombre"
+  },
+  "Mascotte.dc.html": {
+   "x": 0,
+   "y": 11932,
+   "w": 1440,
+   "h": 880,
+   "title": "Mascotte · Spark (proposition)"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Carte.dc.html",
+  "Moments.dc.html",
+  "Filtres.dc.html",
+  "Maintenant.dc.html",
+  "Accueil.dc.html",
+  "Recherche.dc.html",
+  "Etape1.dc.html",
+  "Etape2.dc.html",
+  "Publie.dc.html",
+  "GererPlan.dc.html",
+  "MesPlans.dc.html",
+  "Apercu.dc.html",
+  "PageWeb.dc.html",
+  "PresenceNotif.dc.html",
+  "PresenceFin.dc.html",
+  "Conv1.dc.html",
+  "MomentNew.dc.html",
+  "Personnes.dc.html",
+  "Profil1.dc.html",
+  "Profil2.dc.html",
+  "Messages.dc.html",
+  "Demandes.dc.html",
+  "Conv2.dc.html",
+  "Connexions.dc.html",
+  "Notifications.dc.html",
+  "Moi.dc.html",
+  "Badges.dc.html",
+  "Demarrage.dc.html",
+  "Onb1.dc.html",
+  "Numero.dc.html",
+  "CodeSMS.dc.html",
+  "Onb2.dc.html",
+  "Onb3.dc.html",
+  "Reglages.dc.html",
+  "Confidentialite.dc.html",
+  "Signalement.dc.html",
+  "Aide.dc.html",
+  "EtatAucunResultat.dc.html",
+  "EtatAucuneDiscussion.dc.html",
+  "EtatReseau.dc.html",
+  "EtatComplet.dc.html",
+  "EtatAnnule.dc.html",
+  "EtatLocalisation.dc.html",
+  "AccueilSombre.dc.html",
+  "ExplorerSombre.dc.html",
+  "MessagesSombre.dc.html",
+  "ReglagesSombre.dc.html",
+  "Mascotte.dc.html"
+ ],
+ "notes": {
+  "row0": {
+   "x": 0,
+   "y": 40,
+   "text": "Découvrir",
+   "kind": "title1",
+   "maxW": 3210
+  },
+  "row1": {
+   "x": 0,
+   "y": 1304,
+   "text": "Créer et gérer un plan",
+   "kind": "title1",
+   "maxW": 3210
+  },
+  "row2": {
+   "x": 0,
+   "y": 2568,
+   "text": "Présence et Moments",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "row3": {
+   "x": 0,
+   "y": 3832,
+   "text": "Personnes et messages",
+   "kind": "title1",
+   "maxW": 3680
+  },
+  "row4": {
+   "x": 0,
+   "y": 5096,
+   "text": "Profil et badges",
+   "kind": "title1",
+   "maxW": 900
+  },
+  "row5": {
+   "x": 0,
+   "y": 6360,
+   "text": "Onboarding",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "row6": {
+   "x": 0,
+   "y": 7624,
+   "text": "Réglages et sécurité",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "row7": {
+   "x": 0,
+   "y": 9144,
+   "text": "États vides et erreurs",
+   "kind": "title1",
+   "maxW": 2740
+  },
+  "row8": {
+   "x": 0,
+   "y": 10408,
+   "text": "Mode sombre",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "row9": {
+   "x": 0,
+   "y": 11672,
+   "text": "Mascotte",
+   "kind": "title1",
+   "maxW": 1440
+  }
+ },
+ "designSystems": []
+}
