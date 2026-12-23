@@ -207,12 +207,14 @@ Pas de titre d'organisateur au départ : un badge s'obtient en organisant des pl
 - Un **joker** couvre une semaine ratée ; aucune notification culpabilisante (« Tu vas perdre ta série ! »).
 - Les séries récompensent les participants ; elles restent séparées des badges d'organisateur.
 
-**Mascotte**
+**Mascotte : Livi**
 
-- **Spark** (nom provisoire) : une étincelle jaune née du point du logo, une étoile corail sur la tête, des pieds en tuiles corail et violette.
-- Présente dans l'onboarding, les états vides, le chargement, les badges, les séries et quelques notifications joyeuses.
-- Absente des écrans de sécurité (signalement, blocage, aide, vérification d'âge) et des grands flux (mosaïque, Moments).
-- Animée en Lottie ; dessin final à affiner et à vérifier (ressemblance avec des mascottes existantes).
+- Une étincelle jaune née du point du logo, une étoile corail sur la tête, des pieds en tuiles corail et violette. Livi est une vraie personnalité de l'application.
+- **Ce que fait Livi :** accueille les nouveaux ; propose des plans en disant toujours pourquoi (« Hey ! C'est Livi. J'ai trouvé trois plans qui pourraient te plaire ce week-end ! ») ; annonce qu'un pote vient d'arriver (v1.1, avec la synchro des contacts) ; encourage à sortir quand on n'a pas d'idée ; accompagne les animations et les notifications joyeuses (badge, série, plan publié, idées du week-end).
+- **Limites :** une suggestion ou un encouragement par semaine au plus, jamais pendant les heures calmes, désactivable dans les réglages de notifications.
+- **Ce que Livi ne fait jamais :** les notifications utiles restent neutres (demande acceptée, plan modifié ou annulé, rappel) ; rien côté sécurité (signalement, blocage, aide, vérification d'âge) ; ce n'est pas un chatbot ni un compagnon, on ne discute pas avec Livi ; absent des grands flux (mosaïque, Moments).
+- **Voix :** Livi parle à la première personne, seulement dans ses propres messages ; le reste de l'application garde sa voix habituelle. Un emoji au plus par message.
+- Animé en Lottie. Le nom est à vérifier avec la marque Livit (un service de santé porte déjà ce nom).
 
 ## 5. Parcours prioritaires
 
@@ -389,6 +391,7 @@ Le produit doit démontrer que :
 - Seuils définitifs des badges et du plafond hebdomadaire.
 - Contrôle de la toute première activité d'un nouvel utilisateur.
 - Contrôle d'âge renforcé et modalités de vérification des profils.
+- Vérification du nom de mascotte « Livi » (homonyme dans la santé).
 - Synchro des contacts : v1.1 confirmée, ou MVP s'il reste du temps.
 - Premier modèle de revenu à tester avec les lieux partenaires.
 

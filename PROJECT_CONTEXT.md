@@ -89,6 +89,7 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - RM-28 : un membre n'apparaît en suggestion de contact que s'il a activé « Mes contacts peuvent me trouver » (activé par défaut, désactivable) et n'est pas bloqué ; la suggestion montre seulement prénom et photo, le reste du profil suit les règles habituelles.
 - RM-29 : le carnet d'adresses n'est jamais stocké en clair ; seules des empreintes HMAC des numéros sont gardées pour prévenir « X vient d'arriver », avec suppression possible à tout moment (réglage et suppression de compte).
 - RM-30 : une série compte des semaines consécutives avec au moins un plan réalisé (présence confirmée), jamais des ouvertures d'app ; un joker par série ; aucune notification culpabilisante (v1.1).
+- RM-31 : Livi (mascotte) ne parle que dans ses propres messages : accueil, suggestions avec raison, pote arrivé (v1.1), encouragement (une fois par semaine au plus, hors heures calmes, désactivable), moments joyeux ; jamais dans les notifications utiles, la sécurité ou les erreurs graves ; pas de conversation.
 
 ## 4. Terminologie
 | Terme métier | Nom dans le code | Définition |
@@ -179,7 +180,8 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - 2026-12-14 — Découverte sociale centrée sur le plan (« tes potes y vont ») — rassembler autour d'un plan plutôt que suivre des gens — fil d'abonnés écarté.
 - 2026-12-14 — Recommandations par règles SQL/PostGIS dans l'API au MVP, algorithme appris plus tard avec les plans réalisés comme objectif — pas assez de données au lancement — moteurs séparés écartés.
 - 2026-12-23 — Nom Livit retenu (vérification OAPI avant les stores) — titre de store avec précision car une app homonyme existe.
-- 2026-12-23 — Séries hebdomadaires en v1.1, mascotte Spark, motifs géométriques modernes — l'app vise au-delà du Cameroun — motifs textiles écartés.
+- 2026-12-24 — Mascotte nommée Livi, personnalité de l'app (accueil, suggestions, annonces, fêtes) avec plafond d'une relance par semaine — Spark et un chatbot compagnon écartés.
+- 2026-12-23 — Séries hebdomadaires en v1.1, mascotte, motifs géométriques modernes — l'app vise au-delà du Cameroun — motifs textiles écartés.
 - 2026-12-14 — Synchro des contacts en v1.1, empreintes HMAC (clé `CONTACT_HASH_SECRET`), opt-in, réglage « Mes contacts peuvent me trouver » — levier de rétention, peu utile avant d'avoir des inscrits — comparaison PSI/OPRF écartée pour l'instant.
 
 ## 11. Sécurité & données sensibles
@@ -226,7 +228,7 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - Seuils définitifs des badges et du plafond hebdomadaire ; délai de 7 jours pour publier un Moment.
 - Contrôle d'âge renforcé ; validation juridique (protection des données, droit à l'image).
 - Jeu d'emojis embarqué (Twemoji ou Noto).
-- Mascotte Spark : nom définitif et dessin final (vérifier l'absence de ressemblance avec des mascottes existantes).
+- Mascotte Livi : vérifier le nom (homonyme dans la santé) et la ressemblance du dessin avec des mascottes existantes.
 - Outils e2e (Maestro, Playwright) ; version d'Expo SDK.
 - Synchro des contacts : v1.1 confirmée, ou dans le MVP s'il reste du temps ?
 - Libellés exacts des réglages « Mes contacts peuvent me trouver » et « Masquer mes participations ».

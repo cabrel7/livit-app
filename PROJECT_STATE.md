@@ -1,5 +1,5 @@
 # STATE — Livit
-Updated: 2026-12-23 23:45 | Session: préparation du démarrage
+Updated: 2026-12-24 00:45 | Session: préparation du démarrage
 
 <!-- Injecté au démarrage de chaque session — SEULS LES ~4 000 PREMIERS CARACTÈRES : le plus important en haut. Règles : une ligne par entrée, factuelle, avec fichier / PR / commande si utile. 🔄 Active ≤ 5 entrées. ✅ Done : les 10 dernières ; le reste part dans docs/STATE-ARCHIVE.md. Pas de détail technique ici : ce qui reste vrai durablement va dans PROJECT_CONTEXT.md (§ 3 règles métier, § 10 décisions). -->
 
@@ -34,7 +34,8 @@ Updated: 2026-12-23 23:45 | Session: préparation du démarrage
 * 2026-12-08 — iOS et Android à égalité, pliables inclus ; icônes Phosphor ; carte inclinée MapLibre + Protomaps — reportées en § 10.
 
 ## ✅ Done (10 dernières, plus récente en haut)
-* 2026-12-23 — Nom Livit retenu ; séries (v1.1), mascotte Spark et motifs géométriques validés ; planche mascotte dans la maquette.
+* 2026-12-24 — Mascotte nommée Livi, rôles et limites (RM-31) ; planche mise à jour.
+* 2026-12-23 — Nom Livit retenu ; séries (v1.1), mascotte et motifs géométriques validés ; planche mascotte dans la maquette.
 * 2026-12-14 — Maquettes corrigées (Phosphor plein, carte inclinée, vidéo, tes potes y vont, Apple, réglages).
 * 2026-12-14 — PRD v0.4 et specs UI/UX v1.3 réécrits avec toutes les décisions (`docs/PRD.md`, `docs/UI-UX.md`).
 * 2026-12-14 — Volet découverte sociale et recommandations ajouté à PROJECT_CONTEXT.md.

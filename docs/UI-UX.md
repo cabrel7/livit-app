@@ -137,12 +137,14 @@ Des motifs en accent, pour l'identité, jamais en fond de texte ni dans les gran
 - Un seul motif de base décliné ; SVG légers en tuile ; versions recolorées pour le sombre ; couleurs de la palette.
 - **Décidé : motifs géométriques modernes** (cercles, vagues, tuiles arrondies rappelant la mosaïque du logo). L'application ne s'adresse pas qu'au Cameroun : pas de motifs tirés de tissus traditionnels.
 
-## 2.9. Mascotte : Spark (nom provisoire)
+## 2.9. Mascotte : Livi
 
 - Une étincelle jaune (Sunshine #FFBD45) née du point du logo, avec une étoile corail sur la tête, des joues roses et des pieds en tuiles corail et violette.
 - Quatre poses de base : **Salut** (onboarding), **Fête** (badge, série, plan publié), **Cherche** (aucun résultat), **Repos** (aucune discussion, rien pour l'instant).
-- Lisible à 64, 40 et 24 px ; formes simples pour l'animation en Lottie.
-- Jamais sur les écrans de sécurité ni dans les grands flux. Planche de référence : artboard « Mascotte » de la maquette.
+- Lisible à 64, 40 et 24 px ; formes simples pour l'animation en Lottie. Planche de référence : artboard « Mascotte » de la maquette.
+- **Rôles :** accueil, suggestions de plans avec leur raison, pote arrivé sur Livit (v1.1), encouragement à sortir (une fois par semaine au plus, désactivable), animations et notifications joyeuses.
+- **Voix :** première personne, uniquement dans ses messages : « Hey ! C'est Livi. J'ai trouvé trois plans qui pourraient te plaire ce week-end ! ». Un emoji au plus.
+- **Jamais :** notifications utiles (plan annulé, demande acceptée, rappel), écrans de sécurité, erreurs graves, grands flux. Livi n'est pas un chatbot : il annonce, on ne lui répond pas.
 
 ---
 
@@ -543,7 +545,7 @@ Contrastes suffisants, tailles de texte du téléphone respectées, zones tactil
 - Moments photo et vidéo (≤ 30 s, 1 à 5 médias), lecteur sur mesure en lecture automatique.
 - Badges progressifs avec règles anti-triche.
 - Tes potes y vont, pourquoi ce plan ; synchro des contacts en v1.1.
-- Séries hebdomadaires en v1.1 ; mascotte Spark ; motifs géométriques modernes.
+- Séries hebdomadaires en v1.1 ; mascotte Livi (accueil, suggestions, fêtes) ; motifs géométriques modernes.
 - Ton humain, sérieux sur la sécurité ; emojis encadrés ; langage local en touches rares.
 
 ## Points à arbitrer
