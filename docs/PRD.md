@@ -11,7 +11,7 @@
 - Les mises à jour du 6 décembre (ancienne section 15) sont intégrées dans le corps du document.
 - **Vidéo courte (≤ 30 s) dans les Moments dès le MVP**, en plus des photos.
 - **Présence** : déclarée par les inscrits, vérifiable sur place ; l'organisateur ne fait jamais l'appel.
-- **Nouveau module M — Découverte sociale et recommandations** : « tes potes y vont », recommandations par règles, synchro des contacts en v1.1, aucun pistage publicitaire.
+- **Nouveau module M — Découverte sociale et recommandations** : « tes potes y vont », recommandations par règles, synchro des contacts, séries hebdomadaires, aucun pistage publicitaire.
 - **Carte** : vue inclinée des plans autour de soi ou dans la ville, intégrée au MVP.
 - Connexion Apple ajoutée (obligatoire dès qu'une connexion Google est proposée).
 - Les rencontres amoureuses sont une intention parmi d'autres, pas le but de l'application.
@@ -79,7 +79,7 @@ La plateforme facilite les interactions humaines dans la vie réelle, en réduis
 
 Identifiant public, prénom, photos, présentation, ville et quartier (si l'utilisateur l'autorise), centres d'intérêt, activités favorites, disponibilités, intentions (amitié, sorties, sport, nouvelles connaissances, rencontres), badge d'organisateur si obtenu, Moments et historique selon les paramètres de confidentialité.
 
-Réglages de visibilité propres au social : « Mes contacts peuvent me trouver » (v1.1, activé par défaut) et « Masquer mes participations » (désactivé par défaut).
+Réglages de visibilité propres au social : « Mes contacts peuvent me trouver » (activé par défaut) et « Masquer mes participations » (désactivé par défaut).
 
 ### Module C — Plans (gestion des activités)
 
@@ -124,7 +124,7 @@ Réglages de visibilité propres au social : « Mes contacts peuvent me trouver 
 - **Pas de swipe** de type application de rencontre : on consulte un profil et on envoie une demande.
 - « Se connecter » envoie la demande en un geste, annulable quelques secondes ; les demandes reçues arrivent dans Messages, onglet Demandes.
 - Bloquer un utilisateur, contrôler sa visibilité.
-- Suggestions de contacts du téléphone : v1.1 (Module M).
+- Suggestions de contacts du téléphone (Module M).
 
 ### Module G — Relations
 
@@ -139,7 +139,7 @@ Types : amitié, social et loisirs, professionnel et réseautage, rencontres amo
 
 ### Module I — Notifications
 
-Demande de participation, acceptation ou refus, invitation, nouveau message, rappel de plan, modification ou annulation, demande de connexion (acceptable directement depuis la notification), connexion acceptée, « Ça se passe comment ? », « Comment c'était ? », badge obtenu, nouveau Moment sur un plan suivi, alertes de sécurité. En v1.1 : « Un de tes contacts vient d'arriver sur Livit ». Chaque notification importante existe aussi dans le centre de notifications de l'application.
+Demande de participation, acceptation ou refus, invitation, nouveau message, rappel de plan, modification ou annulation, demande de connexion (acceptable directement depuis la notification), connexion acceptée, « Ça se passe comment ? », « Comment c'était ? », badge obtenu, nouveau Moment sur un plan suivi, alertes de sécurité, « Un de tes contacts vient d'arriver sur Livit ». Chaque notification importante existe aussi dans le centre de notifications de l'application.
 
 ### Module J — Confiance et sécurité
 
@@ -194,12 +194,12 @@ Pas de titre d'organisateur au départ : un badge s'obtient en organisant des pl
 - L'utilisateur voit **pourquoi** un plan lui est proposé (« Près de toi », « 2 de tes potes y vont ») et peut **remettre ses préférences à zéro**.
 - L'objectif des recommandations est le nombre de **plans réalisés**, jamais le temps passé dans l'application.
 - **Invitations par lien** vers un plan : le premier moteur de croissance au lancement.
-- **Synchro des contacts (v1.1)** : « Retrouve tes potes sur Livit », facultative, proposée à l'onboarding et dans les réglages, précédée d'une explication claire. Une personne n'apparaît en suggestion que si elle a activé « Mes contacts peuvent me trouver » ; la suggestion montre seulement le prénom et la photo. Le carnet d'adresses n'est jamais stocké en clair : seules des empreintes protégées des numéros sont gardées pour prévenir « X vient d'arriver », et elles sont supprimables à tout moment.
+- **Synchro des contacts** : « Retrouve tes potes sur Livit », facultative, proposée à l'onboarding et dans les réglages, précédée d'une explication claire. Une personne n'apparaît en suggestion que si elle a activé « Mes contacts peuvent me trouver » ; la suggestion montre seulement le prénom et la photo. Le carnet d'adresses n'est jamais stocké en clair : seules des empreintes protégées des numéros sont gardées pour prévenir « X vient d'arriver », et elles sont supprimables à tout moment.
 - **Plus tard** : recommandations apprises à partir des habitudes, avec le même objectif (plans réalisés) et la même transparence.
 
 ### Module N — Mascotte et séries (nouveau)
 
-**Séries (v1.1)**
+**Séries**
 
 - Une série compte des **semaines d'affilée avec au moins un plan réalisé**, jamais des jours d'ouverture de l'application.
 - Seules les présences confirmées comptent, avec les mêmes règles anti-triche que les badges.
@@ -210,7 +210,7 @@ Pas de titre d'organisateur au départ : un badge s'obtient en organisant des pl
 **Mascotte : Livi (dès le MVP, elle fait partie de l'identité de l'application)**
 
 - Une étincelle jaune née du point du logo, une étoile corail sur la tête, des pieds en tuiles corail et violette. Livi est une vraie personnalité de l'application.
-- **Ce que fait Livi :** accueille les nouveaux ; propose des plans en disant toujours pourquoi (« Hey ! C'est Livi. J'ai trouvé trois plans qui pourraient te plaire ce week-end ! ») ; annonce qu'un pote vient d'arriver (v1.1, avec la synchro des contacts) ; encourage à sortir quand on n'a pas d'idée ; accompagne les animations et les notifications joyeuses (badge, série, plan publié, idées du week-end).
+- **Ce que fait Livi :** accueille les nouveaux ; propose des plans en disant toujours pourquoi (« Hey ! C'est Livi. J'ai trouvé trois plans qui pourraient te plaire ce week-end ! ») ; annonce qu'un pote vient d'arriver (grâce à la synchro des contacts) ; encourage à sortir quand on n'a pas d'idée ; accompagne les animations et les notifications joyeuses (badge, série, plan publié, idées du week-end).
 - **Limites :** une suggestion ou un encouragement par semaine au plus, jamais pendant les heures calmes, désactivable dans les réglages de notifications.
 - **Ce que Livi ne fait jamais :** les notifications utiles restent neutres (demande acceptée, plan modifié ou annulé, rappel) ; rien côté sécurité (signalement, blocage, aide, vérification d'âge) ; ce n'est pas un chatbot ni un compagnon, on ne discute pas avec Livi ; absent des grands flux (mosaïque, Moments).
 - **Voix :** Livi parle à la première personne, seulement dans ses propres messages ; le reste de l'application garde sa voix habituelle. Un emoji au plus par message.
@@ -230,7 +230,7 @@ Pas de titre d'organisateur au départ : un badge s'obtient en organisant des pl
 
 **Parcours 6 — Arriver par un lien partagé :** lien reçu sur WhatsApp → page web du plan → installer ou ouvrir l'application → inscription → retour sur le plan → rejoindre.
 
-**Parcours 7 — Onboarding :** Bienvenue (numéro, Google, Apple ou e-mail, confirmation des 18 ans) → code SMS → profil (photo, prénom, date de naissance, ville) → intérêts et intentions → Accueil. En v1.1 : proposition facultative « Retrouve tes potes ».
+**Parcours 7 — Onboarding :** Bienvenue (numéro, Google, Apple ou e-mail, confirmation des 18 ans) → code SMS → profil (photo, prénom, date de naissance, ville) → intérêts et intentions → proposition facultative « Retrouve tes potes » → Accueil.
 
 ## 6. Architecture de navigation
 
@@ -312,13 +312,13 @@ L'application n'est pas indispensable en soi : les gens utilisent déjà WhatsAp
 | Auteur de Moments | Souvenir, fierté, visibilité auprès du groupe ; pas de course aux likes. |
 | Établissement | Fréquentation et nouveaux clients. |
 
-Les leviers de croissance sont le lien partageable de chaque plan (les gens continueront d'inviter par WhatsApp), la preuve sociale entre connexions, puis la synchro des contacts en v1.1.
+Les leviers de croissance sont le lien partageable de chaque plan (les gens continueront d'inviter par WhatsApp), la preuve sociale entre connexions et la synchro des contacts.
 
 ## 10. Stratégie de lancement
 
 **Phase 0 — Amorçage à Douala :** une seule niche (sport + sorties), deux ou trois quartiers ; 10 à 20 organisateurs réguliers recrutés à la main, avec des outils gratuits ; l'équipe organise elle-même les premiers plans pour que l'application ne soit jamais vide ; observer les comportements réels.
 
-**Phase 1 — Douala :** premiers utilisateurs et communautés d'activité ; élargir progressivement les catégories ; synchro des contacts (v1.1).
+**Phase 1 — Douala :** premiers utilisateurs et communautés d'activité ; élargir progressivement les catégories.
 
 **Phase 2 — Yaoundé :** répliquer le modèle, partenariats locaux, version anglaise des textes.
 
@@ -331,7 +331,7 @@ Les leviers de croissance sont le lien partageable de chaque plan (les gens cont
 - **Acquisition :** nouveaux comptes, coût d'acquisition, complétion des profils, arrivées via liens partagés, invitations envoyées et acceptées.
 - **Activation :** part des utilisateurs qui rejoignent un premier plan, délai avant la première participation.
 - **Engagement :** plans publiés et rejoints, participants par plan, taux de présence effective, Moments publiés par plan réalisé, part des plans avec au moins un Moment.
-- **Social :** connexions créées après un plan, plans rejoints avec au moins une connexion présente ; en v1.1, synchros de contacts et correspondances trouvées.
+- **Social :** connexions créées après un plan, plans rejoints avec au moins une connexion présente, synchros de contacts et correspondances trouvées, séries actives.
 - **Organisateurs :** organisateurs réguliers, progression des badges, délai entre le premier et le troisième plan, taux de réorganisation.
 - **Rétention :** actifs hebdomadaires et mensuels, rétention à J7 et J30.
 - **Confiance :** taux d'annulation, taux d'absence, signalements par plan, délai de traitement, incidents.
@@ -351,12 +351,9 @@ Les leviers de croissance sont le lien partageable de chaque plan (les gens cont
 - Badges d'organisateur (niveaux de base, règles anti-triche).
 - Preuve sociale entre connexions, recommandations par règles.
 - Signalements, blocages, administration et modération.
-- **Mascotte Livi** (identité de l'app) : accueil, suggestions de plans, encouragement à sortir, animations et notifications joyeuses, poses des états vides.
-
-### Prévu en v1.1
-
+- **Mascotte Livi** (identité de l'app) : accueil, suggestions de plans, annonce des potes arrivés, encouragement à sortir, animations et notifications joyeuses, poses des états vides.
 - Synchro des contacts et suggestions « Retrouve tes potes ».
-- Séries hebdomadaires (voir Module N).
+- Séries hebdomadaires (individuelles et de groupe).
 
 ### Hors périmètre initial
 
@@ -393,7 +390,6 @@ Le produit doit démontrer que :
 - Contrôle de la toute première activité d'un nouvel utilisateur.
 - Contrôle d'âge renforcé et modalités de vérification des profils.
 - Vérification du nom de mascotte « Livi » (homonyme dans la santé).
-- Synchro des contacts : v1.1 confirmée, ou MVP s'il reste du temps.
 - Premier modèle de revenu à tester avec les lieux partenaires.
 
 **Statut :** Draft stratégique v0.4 — base de travail pour la conception et le développement.

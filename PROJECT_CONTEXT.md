@@ -44,9 +44,8 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - Pour qui : adultes (18+) à Douala qui veulent sortir, faire une activité ou rencontrer du monde ; organisateurs (particuliers, clubs, coachs, lieux).
 - Problème résolu : trouver quelque chose à faire et quelqu'un avec qui le faire ; sortir du chaos des groupes WhatsApp pour organiser.
 - Proposition de valeur : transformer une envie de sortir en expérience réelle, avec des inconnus de confiance.
-- Dans le périmètre (MVP) : compte (SMS, Google, Apple), profils, plans spontanés et programmés, Disponible maintenant, Explorer (mosaïque, carte, Moments), participation et approbation, présence, Moments photo + vidéo courte, badges, personnes et connexions, messagerie, notifications, signalement, blocage, admin, page web publique d'un plan, mascotte Livi (identité de l'app).
+- Dans le périmètre (MVP) : compte (SMS, Google, Apple), profils, plans spontanés et programmés, Disponible maintenant, Explorer (mosaïque, carte, Moments), participation et approbation, présence, Moments photo + vidéo courte, badges, personnes et connexions, messagerie, notifications, signalement, blocage, admin, page web publique d'un plan, mascotte Livi (identité de l'app), synchro des contacts (« Retrouve tes potes »), séries hebdomadaires.
 - Hors périmètre (explicitement) : paiement et réservation (Mobile Money plus tard), abonnés, likes publics, classements, premium, live, IA conversationnelle, recherche d'adresses, multi-pays, pistage publicitaire entre applications (retargeting), fil d'abonnés.
-- Prévu en v1.1 : synchro des contacts (« Retrouve tes potes »), séries hebdomadaires.
 - North Star : expériences réellement réalisées par semaine (plan ayant eu lieu avec au moins 2 présents).
 - Sources : `docs/PRD.md` (v0.4), `docs/UI-UX.md` (v1.3), `docs/design/maquettes/`.
 
@@ -85,11 +84,11 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - RM-24 : preuve sociale « N de tes potes y vont » sur un plan : ne compte et ne montre que des connexions acceptées, jamais des inconnus, et exclut les membres qui ont activé « Masquer mes participations ».
 - RM-25 : recommandations au MVP par règles simples (proximité, heure, catégorie et intérêts, plans de mes connexions, signaux « Pas pour moi ») ; elles visent les plans réalisés, jamais le temps passé dans l'app. Seules les actions dans Livit servent, aucune donnée d'autres applications.
 - RM-26 : l'utilisateur peut voir pourquoi un plan lui est proposé (« Près de toi », « 2 de tes potes y vont ») et remettre ses préférences de recommandation à zéro.
-- RM-27 : synchro des contacts (v1.1) facultative, proposée à l'onboarding et dans les réglages, précédée d'une explication claire ; refuser n'empêche rien ; accès partiel aux contacts géré.
+- RM-27 : synchro des contacts facultative, proposée à l'onboarding et dans les réglages, précédée d'une explication claire ; refuser n'empêche rien ; accès partiel aux contacts géré.
 - RM-28 : un membre n'apparaît en suggestion de contact que s'il a activé « Mes contacts peuvent me trouver » (activé par défaut, désactivable) et n'est pas bloqué ; la suggestion montre seulement prénom et photo, le reste du profil suit les règles habituelles.
 - RM-29 : le carnet d'adresses n'est jamais stocké en clair ; seules des empreintes HMAC des numéros sont gardées pour prévenir « X vient d'arriver », avec suppression possible à tout moment (réglage et suppression de compte).
-- RM-30 : une série compte des semaines consécutives avec au moins un plan réalisé (présence confirmée), jamais des ouvertures d'app ; un joker par série ; aucune notification culpabilisante (v1.1).
-- RM-31 : Livi (mascotte) ne parle que dans ses propres messages : accueil, suggestions avec raison, pote arrivé (v1.1), encouragement (une fois par semaine au plus, hors heures calmes, désactivable), moments joyeux ; jamais dans les notifications utiles, la sécurité ou les erreurs graves ; pas de conversation.
+- RM-30 : une série compte des semaines consécutives avec au moins un plan réalisé (présence confirmée), jamais des ouvertures d'app ; un joker par série ; aucune notification culpabilisante.
+- RM-31 : Livi (mascotte) ne parle que dans ses propres messages : accueil, suggestions avec raison, pote arrivé, encouragement (une fois par semaine au plus, hors heures calmes, désactivable), moments joyeux ; jamais dans les notifications utiles, la sécurité ou les erreurs graves ; pas de conversation.
 
 ## 4. Terminologie
 | Terme métier | Nom dans le code | Définition |
@@ -134,7 +133,7 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 | Plans | `activities`, `activity_participants`, `places`, `favorites` | `public_point` geography(Point) + index GiST, `exact_point` (participants confirmés), `status`, `slug`, `capacity_min/max`, `join_mode` ; unicité (activity_id, user_id) ; index (status, starts_at) |
 | Présence | `presences` | `level` (declared/verified), `source`, unicité (activity_id, user_id) ; aucune coordonnée |
 | Moments | `moments`, `moment_media`, `moment_reactions`, `media` | `media.kind` (photo/video), `variants` (json), `duration_s`, `moderation_status`, `blurhash` |
-| Social | `connections`, `blocks`, `contact_hashes` (v1.1) | `connections.context_activity_id`, statut pending/accepted/declined/cancelled ; `contact_hashes` : propriétaire, empreinte HMAC, date — jamais de numéro en clair |
+| Social | `connections`, `blocks`, `contact_hashes` | `connections.context_activity_id`, statut pending/accepted/declined/cancelled ; `contact_hashes` : propriétaire, empreinte HMAC, date — jamais de numéro en clair |
 | Messagerie | `conversations`, `conversation_members`, `messages` | `type` (private/activity_group), `messages.type` (text/photo/system) ; index (conversation_id, created_at) |
 | Badges | `badge_levels`, `user_badges`, `organizer_stats` | seuils en config ; `revoked_at` |
 | Confiance | `reports`, `audit_logs`, `notifications` | `reports.target_type` (user/activity/moment/message) |
@@ -180,15 +179,17 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - 2026-12-14 — Découverte sociale centrée sur le plan (« tes potes y vont ») — rassembler autour d'un plan plutôt que suivre des gens — fil d'abonnés écarté.
 - 2026-12-14 — Recommandations par règles SQL/PostGIS dans l'API au MVP, algorithme appris plus tard avec les plans réalisés comme objectif — pas assez de données au lancement — moteurs séparés écartés.
 - 2026-12-23 — Nom Livit retenu (vérification OAPI avant les stores) — titre de store avec précision car une app homonyme existe.
+- 2026-12-24 — Mascotte redessinée : le « L » du logo qui prend vie (corps corail, basket violette, point jaune « live ») — la boule souriante faisait emoji.
 - 2026-12-24 — Mascotte nommée Livi, présente dès le MVP car elle porte l'identité de l'app, personnalité de l'app (accueil, suggestions, annonces, fêtes) avec plafond d'une relance par semaine — Spark et un chatbot compagnon écartés.
-- 2026-12-23 — Séries hebdomadaires en v1.1, mascotte, motifs géométriques modernes — l'app vise au-delà du Cameroun — motifs textiles écartés.
-- 2026-12-14 — Synchro des contacts en v1.1, empreintes HMAC (clé `CONTACT_HASH_SECRET`), opt-in, réglage « Mes contacts peuvent me trouver » — levier de rétention, peu utile avant d'avoir des inscrits — comparaison PSI/OPRF écartée pour l'instant.
+- ~~2026-12-23 — Séries hebdomadaires en v1.1, mascotte, motifs géométriques modernes — l'app vise au-delà du Cameroun — motifs textiles écartés.~~ (séries avancées au MVP le 2026-12-24)
+- 2026-12-24 — Synchro des contacts (empreintes HMAC, clé `CONTACT_HASH_SECRET`, opt-in, réglage « Mes contacts peuvent me trouver »), annonces de potes et séries hebdomadaires dès le MVP ; motifs géométriques modernes maintenus — la boucle sociale fait partie de la v1 — v1.1 écartée.
+- ~~2026-12-14 — Synchro des contacts en v1.1, empreintes HMAC (clé `CONTACT_HASH_SECRET`), opt-in, réglage « Mes contacts peuvent me trouver » — levier de rétention, peu utile avant d'avoir des inscrits — comparaison PSI/OPRF écartée pour l'instant.~~ (avancée au MVP le 2026-12-24)
 
 ## 11. Sécurité & données sensibles
 - Données personnelles : téléphone, e-mail, date de naissance, photos, intentions (dont rencontres amoureuses), messages, présences. Stockées dans PostgreSQL et R2 ; jamais dans les logs (pino avec masquage).
 - Position : aucune position d'utilisateur stockée (invariant 1) ; médias nettoyés de leurs métadonnées GPS (invariant 3).
 - Règles d'accès : point de rendez-vous précis et liste des participants réservés aux participants confirmés ; profils et Moments selon `user_settings` ; blocage appliqué dans toutes les requêtes (profils, recherche, messages, Moments, suggestions de contacts, preuve sociale) ; participations visibles des seules connexions, sauf « Masquer mes participations ».
-- Contacts (v1.1) : empreintes HMAC seulement, clé `CONTACT_HASH_SECRET` côté serveur, suppression sur demande ; explication obligatoire avant la demande d'accès (règles Google Play et Apple).
+- Contacts : empreintes HMAC seulement, clé `CONTACT_HASH_SECRET` côté serveur, suppression sur demande ; explication obligatoire avant la demande d'accès (règles Google Play et Apple).
 - Âge : 18+ déclaré à l'inscription ; TODO(question): contrôle renforcé (§ 15).
 - Secrets : variables d'environnement validées au démarrage (`@t3-oss/env-core`), fichiers `.env` jamais commités ; noms listés en § 9.
 - Conformité : loi camerounaise sur la protection des données personnelles (TODO(question): validation juridique, § 15) ; règles des stores sur les contenus utilisateurs (signalement, blocage, modération, suppression de compte dans l'app) ; connexion Apple obligatoire puisque Google est proposé.
@@ -230,6 +231,5 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - Jeu d'emojis embarqué (Twemoji ou Noto).
 - Mascotte Livi : vérifier le nom (homonyme dans la santé) et la ressemblance du dessin avec des mascottes existantes.
 - Outils e2e (Maestro, Playwright) ; version d'Expo SDK.
-- Synchro des contacts : v1.1 confirmée, ou dans le MVP s'il reste du temps ?
 - Libellés exacts des réglages « Mes contacts peuvent me trouver » et « Masquer mes participations ».
-- Maquettes restant à faire (`docs/UI-UX.md` § 22) : fiche d'un plan dans le nouveau style, lecteur vidéo détaillé, envoi d'un Moment en cours, versions pliables, Retrouve tes potes (v1.1).
+- Maquettes restant à faire (`docs/UI-UX.md` § 22) : fiche d'un plan dans le nouveau style, lecteur vidéo détaillé, envoi d'un Moment en cours, versions pliables, Retrouve tes potes, séries.

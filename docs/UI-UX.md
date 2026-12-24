@@ -11,7 +11,7 @@
 - Icônes : **Phosphor** à la place de Lucide.
 - **Vidéo courte (≤ 30 s) dans les Moments** dès le MVP ; lecteur vidéo sur mesure.
 - Carte : **vue inclinée**, pas de bâtiments en 3D.
-- Nouvelle section **Découverte sociale** : « tes potes y vont », raison d'une recommandation, réglages de visibilité, synchro des contacts (v1.1).
+- Nouvelle section **Découverte sociale** : « tes potes y vont », raison d'une recommandation, réglages de visibilité, synchro des contacts, séries.
 - Responsive : iPhone, Android et **pliables** ; nouvelle règle d'emojis et de langage local ; motifs graphiques.
 
 ---
@@ -142,7 +142,7 @@ Des motifs en accent, pour l'identité, jamais en fond de texte ni dans les gran
 - Une étincelle jaune (Sunshine #FFBD45) née du point du logo, avec une étoile corail sur la tête, des joues roses et des pieds en tuiles corail et violette.
 - Quatre poses de base : **Salut** (onboarding), **Fête** (badge, série, plan publié), **Cherche** (aucun résultat), **Repos** (aucune discussion, rien pour l'instant).
 - Lisible à 64, 40 et 24 px ; formes simples pour l'animation en Lottie. Planche de référence : artboard « Mascotte » de la maquette.
-- **Rôles :** accueil, suggestions de plans avec leur raison, pote arrivé sur Livit (v1.1), encouragement à sortir (une fois par semaine au plus, désactivable), animations et notifications joyeuses.
+- **Rôles :** accueil, suggestions de plans avec leur raison, pote arrivé sur Livit, encouragement à sortir (une fois par semaine au plus, désactivable), animations et notifications joyeuses.
 - **Voix :** première personne, uniquement dans ses messages : « Hey ! C'est Livi. J'ai trouvé trois plans qui pourraient te plaire ce week-end ! ». Un emoji au plus.
 - **Jamais :** notifications utiles (plan annulé, demande acceptée, rappel), écrans de sécurité, erreurs graves, grands flux. Livi n'est pas un chatbot : il annonce, on ne lui répond pas.
 
@@ -391,7 +391,7 @@ Grande photo, prénom et âge, vérification, quartier et distance approximative
 
 Petite mention sur les plans recommandés (« Près de toi », « Tes potes y vont », « Parce que tu aimes le sport ») ; dans les réglages, « Réinitialiser mes recommandations ».
 
-## 12.5. Retrouve tes potes (v1.1)
+## 12.5. Retrouve tes potes
 
 - Proposé à la fin de l'onboarding et dans les réglages, **facultatif** ; un écran explique clairement ce qui est fait avant la demande d'accès aux contacts.
 - Accès partiel aux contacts géré (l'utilisateur peut n'en partager qu'une partie).
@@ -427,7 +427,7 @@ Badge actuel en grand, progression vers le suivant, quatre niveaux : Premier pla
 2. **Ton numéro**, puis **le code** (pavé numérique, renvoi du code).
 3. **Toi** : photo, prénom, date de naissance (seul l'âge est affiché), ville.
 4. **Intérêts et intentions** : au moins 3 catégories, ce que tu cherches ; modifiable à tout moment.
-5. (v1.1) **Retrouve tes potes**, facultatif.
+5. **Retrouve tes potes**, facultatif.
 
 Arrivé par un lien : retour au plan d'origine après l'inscription. Les préférences facultatives se complètent plus tard.
 
@@ -435,7 +435,7 @@ Arrivé par un lien : retour au plan d'origine après l'inscription. Les préfé
 
 # 16. Notifications
 
-Centre de notifications groupé par Aujourd'hui et Cette semaine, pastille pour les non-lues. Types : demande de connexion (Accepter / Refuser dans la notification), demande de participation, participation acceptée ou refusée, rappel de plan, « Ça se passe comment ? », « Comment c'était ? », changement d'heure ou de lieu, plan annulé, nouveau message, badge obtenu, nouveau Moment sur un plan suivi ; en v1.1, contact arrivé sur Livit. Chaque notification mène à son contexte et reste configurable par type.
+Centre de notifications groupé par Aujourd'hui et Cette semaine, pastille pour les non-lues. Types : demande de connexion (Accepter / Refuser dans la notification), demande de participation, participation acceptée ou refusée, rappel de plan, « Ça se passe comment ? », « Comment c'était ? », changement d'heure ou de lieu, plan annulé, nouveau message, badge obtenu, nouveau Moment sur un plan suivi, contact arrivé sur Livit, série (semaine validée). Chaque notification mène à son contexte et reste configurable par type.
 
 ---
 
@@ -443,7 +443,7 @@ Centre de notifications groupé par Aujourd'hui et Cette semaine, pastille pour 
 
 - **Compte** : numéro, e-mail, connexions Google et Apple, déconnexion, suppression du compte.
 - **Notifications** : par type.
-- **Confidentialité et sécurité** : qui voit mon profil, qui peut me demander une connexion, afficher mon quartier, afficher ma disponibilité, visibilité par défaut de mes Moments, **Masquer mes participations**, **Mes contacts peuvent me trouver** (v1.1), réinitialiser mes recommandations, utilisateurs bloqués, mes signalements. Rappel : « Ta position précise n'est jamais partagée. »
+- **Confidentialité et sécurité** : qui voit mon profil, qui peut me demander une connexion, afficher mon quartier, afficher ma disponibilité, visibilité par défaut de mes Moments, **Masquer mes participations**, **Mes contacts peuvent me trouver**, réinitialiser mes recommandations, utilisateurs bloqués, mes signalements. Rappel : « Ta position précise n'est jamais partagée. »
 - **Apparence** : Système (par défaut), Clair, Sombre.
 - **Langue**, **Ville**, **Aide et sécurité**, **Règles de conduite**.
 
@@ -490,7 +490,7 @@ Contrastes suffisants, tailles de texte du téléphone respectées, zones tactil
 
 **Corrections appliquées le 14 décembre :** icônes Phosphor (Fill, Bold, Duotone), carte inclinée, vidéo dans les Moments, « tes potes y vont », bouton Apple, nouveaux réglages de confidentialité.
 
-**À maquetter :** fiche d'un plan dans le nouveau style, lecteur vidéo (pause, son, progression), envoi en cours d'un Moment, versions pliables (mosaïque 3 colonnes), Retrouve tes potes (v1.1), autres écrans en sombre par les composants.
+**À maquetter :** fiche d'un plan dans le nouveau style, lecteur vidéo (pause, son, progression), envoi en cours d'un Moment, versions pliables (mosaïque 3 colonnes), Retrouve tes potes, série sur le profil et sur un plan récurrent, autres écrans en sombre par les composants.
 
 ---
 
@@ -527,7 +527,7 @@ Contrastes suffisants, tailles de texte du téléphone respectées, zones tactil
 - **Priorité 1 — Expérience principale** : onboarding (SMS, Google, Apple), profil, Accueil, Explorer (mosaïque, carte, filtres), Disponible maintenant, fiche, création en 2 écrans et partage, participation, présence, page web publique, **mascotte Livi** (onboarding, états vides, chargement).
 - **Priorité 2 — Expérience sociale** : Personnes, profils, connexions, messagerie, notifications, Moments (photo et vidéo), badges, tes potes y vont, pourquoi ce plan, suggestions et fêtes de Livi.
 - **Priorité 3 — Confiance et gestion** : signalement, blocage, modération, réglages de confidentialité, gestion du plan, Mes plans.
-- **v1.1** : Retrouve tes potes (contacts).
+- **Priorité 2 aussi** : Retrouve tes potes (contacts), séries hebdomadaires.
 - **Plus tard** : outils avancés pour organisateurs, plans payants (Mobile Money), recherche d'adresses.
 
 ---
@@ -544,8 +544,8 @@ Contrastes suffisants, tailles de texte du téléphone respectées, zones tactil
 - Présence déclarée par les inscrits, vérification sur place facultative.
 - Moments photo et vidéo (≤ 30 s, 1 à 5 médias), lecteur sur mesure en lecture automatique.
 - Badges progressifs avec règles anti-triche.
-- Tes potes y vont, pourquoi ce plan ; synchro des contacts en v1.1.
-- Séries hebdomadaires en v1.1 ; mascotte Livi (accueil, suggestions, fêtes) ; motifs géométriques modernes.
+- Tes potes y vont, pourquoi ce plan ; synchro des contacts dès le MVP.
+- Séries hebdomadaires dès le MVP ; mascotte Livi (accueil, suggestions, fêtes) ; motifs géométriques modernes.
 - Ton humain, sérieux sur la sécurité ; emojis encadrés ; langage local en touches rares.
 
 ## Points à arbitrer
