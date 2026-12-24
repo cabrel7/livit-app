@@ -209,7 +209,7 @@ Pas de titre d'organisateur au départ : un badge s'obtient en organisant des pl
 
 **Mascotte : Livi (dès le MVP, elle fait partie de l'identité de l'application)**
 
-- Une étincelle jaune née du point du logo, une étoile corail sur la tête, des pieds en tuiles corail et violette. Livi est une vraie personnalité de l'application.
+- Livi, c'est le « L » du logo qui prend vie : la grande tuile corail devient son corps, la petite tuile violette sa basket qui fait un pas dehors, et le point jaune « live » l'accompagne. Livi est une vraie personnalité de l'application.
 - **Ce que fait Livi :** accueille les nouveaux ; propose des plans en disant toujours pourquoi (« Hey ! C'est Livi. J'ai trouvé trois plans qui pourraient te plaire ce week-end ! ») ; annonce qu'un pote vient d'arriver (grâce à la synchro des contacts) ; encourage à sortir quand on n'a pas d'idée ; accompagne les animations et les notifications joyeuses (badge, série, plan publié, idées du week-end).
 - **Limites :** une suggestion ou un encouragement par semaine au plus, jamais pendant les heures calmes, désactivable dans les réglages de notifications.
 - **Ce que Livi ne fait jamais :** les notifications utiles restent neutres (demande acceptée, plan modifié ou annulé, rappel) ; rien côté sécurité (signalement, blocage, aide, vérification d'âge) ; ce n'est pas un chatbot ni un compagnon, on ne discute pas avec Livi ; absent des grands flux (mosaïque, Moments).

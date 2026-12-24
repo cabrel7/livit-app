@@ -139,7 +139,7 @@ Des motifs en accent, pour l'identité, jamais en fond de texte ni dans les gran
 
 ## 2.9. Mascotte : Livi (dès le MVP)
 
-- Une étincelle jaune (Sunshine #FFBD45) née du point du logo, avec une étoile corail sur la tête, des joues roses et des pieds en tuiles corail et violette.
+- Le « L » du logo qui prend vie : corps en grande tuile corail (#FF5B55, bras #E2433E), basket en petite tuile violette (#7557E8), point jaune « live » (#FFBD45) qui l'accompagne, yeux et jambe Deep Ink. Pas de visage rond ni de joues : il ne doit pas ressembler à un emoji.
 - Quatre poses de base : **Salut** (onboarding), **Fête** (badge, série, plan publié), **Cherche** (aucun résultat), **Repos** (aucune discussion, rien pour l'instant).
 - Lisible à 64, 40 et 24 px ; formes simples pour l'animation en Lottie. Planche de référence : artboard « Mascotte » de la maquette.
 - **Rôles :** accueil, suggestions de plans avec leur raison, pote arrivé sur Livit, encouragement à sortir (une fois par semaine au plus, désactivable), animations et notifications joyeuses.
