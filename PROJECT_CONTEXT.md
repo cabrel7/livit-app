@@ -44,7 +44,7 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - Pour qui : adultes (18+) à Douala qui veulent sortir, faire une activité ou rencontrer du monde ; organisateurs (particuliers, clubs, coachs, lieux).
 - Problème résolu : trouver quelque chose à faire et quelqu'un avec qui le faire ; sortir du chaos des groupes WhatsApp pour organiser.
 - Proposition de valeur : transformer une envie de sortir en expérience réelle, avec des inconnus de confiance.
-- Dans le périmètre (MVP) : compte (SMS, Google, Apple), profils, plans spontanés et programmés, Disponible maintenant, Explorer (mosaïque, carte, Moments), participation et approbation, présence, Moments photo + vidéo courte, badges, personnes et connexions, messagerie, notifications, signalement, blocage, admin, page web publique d'un plan.
+- Dans le périmètre (MVP) : compte (SMS, Google, Apple), profils, plans spontanés et programmés, Disponible maintenant, Explorer (mosaïque, carte, Moments), participation et approbation, présence, Moments photo + vidéo courte, badges, personnes et connexions, messagerie, notifications, signalement, blocage, admin, page web publique d'un plan, mascotte Livi (identité de l'app).
 - Hors périmètre (explicitement) : paiement et réservation (Mobile Money plus tard), abonnés, likes publics, classements, premium, live, IA conversationnelle, recherche d'adresses, multi-pays, pistage publicitaire entre applications (retargeting), fil d'abonnés.
 - Prévu en v1.1 : synchro des contacts (« Retrouve tes potes »), séries hebdomadaires.
 - North Star : expériences réellement réalisées par semaine (plan ayant eu lieu avec au moins 2 présents).
@@ -180,7 +180,7 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - 2026-12-14 — Découverte sociale centrée sur le plan (« tes potes y vont ») — rassembler autour d'un plan plutôt que suivre des gens — fil d'abonnés écarté.
 - 2026-12-14 — Recommandations par règles SQL/PostGIS dans l'API au MVP, algorithme appris plus tard avec les plans réalisés comme objectif — pas assez de données au lancement — moteurs séparés écartés.
 - 2026-12-23 — Nom Livit retenu (vérification OAPI avant les stores) — titre de store avec précision car une app homonyme existe.
-- 2026-12-24 — Mascotte nommée Livi, personnalité de l'app (accueil, suggestions, annonces, fêtes) avec plafond d'une relance par semaine — Spark et un chatbot compagnon écartés.
+- 2026-12-24 — Mascotte nommée Livi, présente dès le MVP car elle porte l'identité de l'app, personnalité de l'app (accueil, suggestions, annonces, fêtes) avec plafond d'une relance par semaine — Spark et un chatbot compagnon écartés.
 - 2026-12-23 — Séries hebdomadaires en v1.1, mascotte, motifs géométriques modernes — l'app vise au-delà du Cameroun — motifs textiles écartés.
 - 2026-12-14 — Synchro des contacts en v1.1, empreintes HMAC (clé `CONTACT_HASH_SECRET`), opt-in, réglage « Mes contacts peuvent me trouver » — levier de rétention, peu utile avant d'avoir des inscrits — comparaison PSI/OPRF écartée pour l'instant.
 

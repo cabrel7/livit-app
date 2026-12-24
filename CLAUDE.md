@@ -18,7 +18,7 @@ Le PROTOCOLE ORCHESTRATION V5 (v5.4) s'applique à toute demande (CLAUDE.md glob
 ## Stack
 
 * Monorepo : pnpm + Turborepo · TypeScript strict partout · Biome (lint + format)
-* Mobile : Expo (React Native) + expo-router · Unistyles (thème, breakpoints) · Reanimated + Gesture Handler · FlashList · expo-image · Phosphor (`phosphor-react-native`) · TanStack Query (cache persisté MMKV) · Zustand · react-hook-form + Zod · i18next
+* Mobile : Expo (React Native) + expo-router · Unistyles (thème, breakpoints) · Reanimated + Gesture Handler · FlashList · expo-image · Phosphor (`phosphor-react-native`) · lottie-react-native (animations de Livi) · TanStack Query (cache persisté MMKV) · Zustand · react-hook-form + Zod · i18next
 * Web : Nuxt (SSR) — pages publiques des plans, site, admin (Nuxt UI)
 * Backend : Hono sur Node · @hono/zod-openapi · client RPC typé Hono · Better Auth · BullMQ (Redis) · Socket.IO (adaptateur Redis)
 * Base de données : PostgreSQL + PostGIS · Drizzle ORM + drizzle-kit

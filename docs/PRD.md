@@ -197,7 +197,7 @@ Pas de titre d'organisateur au départ : un badge s'obtient en organisant des pl
 - **Synchro des contacts (v1.1)** : « Retrouve tes potes sur Livit », facultative, proposée à l'onboarding et dans les réglages, précédée d'une explication claire. Une personne n'apparaît en suggestion que si elle a activé « Mes contacts peuvent me trouver » ; la suggestion montre seulement le prénom et la photo. Le carnet d'adresses n'est jamais stocké en clair : seules des empreintes protégées des numéros sont gardées pour prévenir « X vient d'arriver », et elles sont supprimables à tout moment.
 - **Plus tard** : recommandations apprises à partir des habitudes, avec le même objectif (plans réalisés) et la même transparence.
 
-### Module N — Séries et mascotte (nouveau)
+### Module N — Mascotte et séries (nouveau)
 
 **Séries (v1.1)**
 
@@ -207,7 +207,7 @@ Pas de titre d'organisateur au départ : un badge s'obtient en organisant des pl
 - Un **joker** couvre une semaine ratée ; aucune notification culpabilisante (« Tu vas perdre ta série ! »).
 - Les séries récompensent les participants ; elles restent séparées des badges d'organisateur.
 
-**Mascotte : Livi**
+**Mascotte : Livi (dès le MVP, elle fait partie de l'identité de l'application)**
 
 - Une étincelle jaune née du point du logo, une étoile corail sur la tête, des pieds en tuiles corail et violette. Livi est une vraie personnalité de l'application.
 - **Ce que fait Livi :** accueille les nouveaux ; propose des plans en disant toujours pourquoi (« Hey ! C'est Livi. J'ai trouvé trois plans qui pourraient te plaire ce week-end ! ») ; annonce qu'un pote vient d'arriver (v1.1, avec la synchro des contacts) ; encourage à sortir quand on n'a pas d'idée ; accompagne les animations et les notifications joyeuses (badge, série, plan publié, idées du week-end).
@@ -351,6 +351,7 @@ Les leviers de croissance sont le lien partageable de chaque plan (les gens cont
 - Badges d'organisateur (niveaux de base, règles anti-triche).
 - Preuve sociale entre connexions, recommandations par règles.
 - Signalements, blocages, administration et modération.
+- **Mascotte Livi** (identité de l'app) : accueil, suggestions de plans, encouragement à sortir, animations et notifications joyeuses, poses des états vides.
 
 ### Prévu en v1.1
 

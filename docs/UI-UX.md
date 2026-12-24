@@ -137,7 +137,7 @@ Des motifs en accent, pour l'identité, jamais en fond de texte ni dans les gran
 - Un seul motif de base décliné ; SVG légers en tuile ; versions recolorées pour le sombre ; couleurs de la palette.
 - **Décidé : motifs géométriques modernes** (cercles, vagues, tuiles arrondies rappelant la mosaïque du logo). L'application ne s'adresse pas qu'au Cameroun : pas de motifs tirés de tissus traditionnels.
 
-## 2.9. Mascotte : Livi
+## 2.9. Mascotte : Livi (dès le MVP)
 
 - Une étincelle jaune (Sunshine #FFBD45) née du point du logo, avec une étoile corail sur la tête, des joues roses et des pieds en tuiles corail et violette.
 - Quatre poses de base : **Salut** (onboarding), **Fête** (badge, série, plan publié), **Cherche** (aucun résultat), **Repos** (aucune discussion, rien pour l'instant).
@@ -524,8 +524,8 @@ Contrastes suffisants, tailles de texte du téléphone respectées, zones tactil
 
 # 25. Priorités de conception (MVP)
 
-- **Priorité 1 — Expérience principale** : onboarding (SMS, Google, Apple), profil, Accueil, Explorer (mosaïque, carte, filtres), Disponible maintenant, fiche, création en 2 écrans et partage, participation, présence, page web publique.
-- **Priorité 2 — Expérience sociale** : Personnes, profils, connexions, messagerie, notifications, Moments (photo et vidéo), badges, tes potes y vont, pourquoi ce plan.
+- **Priorité 1 — Expérience principale** : onboarding (SMS, Google, Apple), profil, Accueil, Explorer (mosaïque, carte, filtres), Disponible maintenant, fiche, création en 2 écrans et partage, participation, présence, page web publique, **mascotte Livi** (onboarding, états vides, chargement).
+- **Priorité 2 — Expérience sociale** : Personnes, profils, connexions, messagerie, notifications, Moments (photo et vidéo), badges, tes potes y vont, pourquoi ce plan, suggestions et fêtes de Livi.
 - **Priorité 3 — Confiance et gestion** : signalement, blocage, modération, réglages de confidentialité, gestion du plan, Mes plans.
 - **v1.1** : Retrouve tes potes (contacts).
 - **Plus tard** : outils avancés pour organisateurs, plans payants (Mobile Money), recherche d'adresses.
