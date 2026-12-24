@@ -179,7 +179,7 @@ nouveau modèle de données passe en **critique** le temps de cette feature, que
 - 2026-12-14 — Découverte sociale centrée sur le plan (« tes potes y vont ») — rassembler autour d'un plan plutôt que suivre des gens — fil d'abonnés écarté.
 - 2026-12-14 — Recommandations par règles SQL/PostGIS dans l'API au MVP, algorithme appris plus tard avec les plans réalisés comme objectif — pas assez de données au lancement — moteurs séparés écartés.
 - 2026-12-23 — Nom Livit retenu (vérification OAPI avant les stores) — titre de store avec précision car une app homonyme existe.
-- 2026-12-24 — Mascotte redessinée : le « L » du logo qui prend vie (corps corail, basket violette, point jaune « live ») — la boule souriante faisait emoji.
+- 2026-12-24 — Mascotte redessinée : petit personnage rond en dégradé corail-rose, tuiles de la mosaïque sur le ventre, baskets, antenne avec le point « live » — la boule jaune faisait emoji et le « L » corail faisait monstre.
 - 2026-12-24 — Mascotte nommée Livi, présente dès le MVP car elle porte l'identité de l'app, personnalité de l'app (accueil, suggestions, annonces, fêtes) avec plafond d'une relance par semaine — Spark et un chatbot compagnon écartés.
 - ~~2026-12-23 — Séries hebdomadaires en v1.1, mascotte, motifs géométriques modernes — l'app vise au-delà du Cameroun — motifs textiles écartés.~~ (séries avancées au MVP le 2026-12-24)
 - 2026-12-24 — Synchro des contacts (empreintes HMAC, clé `CONTACT_HASH_SECRET`, opt-in, réglage « Mes contacts peuvent me trouver »), annonces de potes et séries hebdomadaires dès le MVP ; motifs géométriques modernes maintenus — la boucle sociale fait partie de la v1 — v1.1 écartée.
